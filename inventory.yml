@@ -1,7 +1,9 @@
+# Inventario de servidores gestionados por el nodo controlador Ansible
 all:
   hosts:
     dns:
       ansible_host: 192.168.57.5
+      # Clave privada de Vagrant copiada localmente para evitar conflictos de permisos en Windows
       ansible_ssh_private_key_file: ./private_keys/dns.key.rsa
     negocio:
       ansible_host: 192.168.57.7
